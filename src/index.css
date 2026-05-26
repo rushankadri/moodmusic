@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-text-color: var(--theme-text);
+  --color-accent-color: var(--theme-accent);
+}
+
+:root {
+  --theme-bg: #ffffff;
+  --theme-text: #1a1a1a;
+  --theme-accent: #6366f1;
+}
+
+.dark {
+  --theme-bg: #121212;
+  --theme-text: #f3f4f6;
+  --theme-accent: #818cf8;
+}
+
+body {
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  transition: background-color 0.5s ease, color 0.5s ease;
+  min-height: 100vh;
+}
+
+/* Dynamic Themes Based on Mood */
+body[data-mood="happy"] {
+  --theme-bg: #fff9c4;
+  --theme-accent: #fbc02d;
+}
+.dark body[data-mood="happy"] {
+  --theme-bg: #3e3816;
+}
+
+body[data-mood="sad"] {
+  --theme-bg: #e3f2fd;
+  --theme-accent: #1976d2;
+}
+.dark body[data-mood="sad"] {
+  --theme-bg: #112233;
+}
+
+body[data-mood="relaxed"] {
+  --theme-bg: #e8f5e9;
+  --theme-accent: #388e3c;
+}
+.dark body[data-mood="relaxed"] {
+  --theme-bg: #1b3320;
+}
+
+body[data-mood="motivated"] {
+  --theme-bg: #fff3e0;
+  --theme-accent: #f57c00;
+}
+.dark body[data-mood="motivated"] {
+  --theme-bg: #442a11;
+}
+
+body[data-mood="romantic"] {
+  --theme-bg: #fce4ec;
+  --theme-accent: #c2185b;
+}
+.dark body[data-mood="romantic"] {
+  --theme-bg: #3f192b;
+}
+
+body[data-mood="sleepy"] {
+  --theme-bg: #f3e5f5;
+  --theme-accent: #7b1fa2;
+}
+.dark body[data-mood="sleepy"] {
+  --theme-bg: #2a1b38;
+}
+
+body[data-mood="excited"] {
+  --theme-bg: #fbe9e7;
+  --theme-accent: #e64a19;
+}
+.dark body[data-mood="excited"] {
+  --theme-bg: #421c11;
+}
+
+body[data-mood="stressed"] {
+  --theme-bg: #efebe9;
+  --theme-accent: #5d4037;
+}
+.dark body[data-mood="stressed"] {
+  --theme-bg: #2b2421;
+}
